@@ -19,6 +19,7 @@ Research Area
 
 What's New
 ======
+- [12/2026] Our paper titled “Membership Inference Attacks in Merged LLMs: Measurement, Explanation, and Mitigation” was accepted by [Usenix Security 2027](https://www.usenix.org/conference/usenixsecurity27)!
 - [06/2026] Our paper titled “GEO-Detective: Unveiling Location Privacy Risks in Images with LLM Agents” was accepted by [ECCV 2026](https://eccv.ecva.net/)!
 - [01/2026] Our paper titled "Defeating Cerberus: Privacy-Leakage Mitigation in Vision Language Models" got accepted in [EACL 2026](https://2026.eacl.org/)!
 - [08/2025] Our paper titled "Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification" got accepted in [EMNLP 2025](https://2025.emnlp.org/)!
